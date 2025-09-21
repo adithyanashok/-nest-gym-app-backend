@@ -1,6 +1,6 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { Repository } from 'typeorm';
-import { Plan } from './entities/plan.enitity';
+import { Plan } from './entities/plan.entity';
 import { InjectRepository } from '@nestjs/typeorm';
 import { CreatePlanDto } from './dtos/create-plan.dto';
 import { ApiResponse } from 'src/common/dtos/api-response.dto';

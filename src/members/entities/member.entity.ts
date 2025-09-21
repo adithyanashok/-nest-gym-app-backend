@@ -1,4 +1,4 @@
-import { Plan } from 'src/plans/entities/plan.enitity';
+import { Plan } from 'src/plans/entities/plan.entity';
 import {
   Column,
   CreateDateColumn,

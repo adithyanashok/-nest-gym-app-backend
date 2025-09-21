@@ -2,7 +2,7 @@ import { BadRequestException, Injectable } from '@nestjs/common';
 import { Repository } from 'typeorm';
 import { Amount } from './entities/amount.entity';
 import { InjectRepository } from '@nestjs/typeorm';
-import { Plan } from 'src/plans/entities/plan.enitity';
+import { Plan } from 'src/plans/entities/plan.entity';
 
 @Injectable()
 export class AmountsService {
